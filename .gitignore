@@ -1,0 +1,8 @@
+# Local config — never commit
+.claude/settings.local.json
+.mcp.json
+
+# Claude internal state
+.claude/projects/
+.claude/todos/
+.claude/statsig/
